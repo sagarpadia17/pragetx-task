@@ -1,0 +1,112 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulseIn {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes pulseOut {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(0);
+    opacity: 1;
+  }
+}
+
+.animate-in {
+  animation: pulseIn 0.4s ease forwards;
+}
+
+.animate-out {
+  animation: pulseOut 0.4s ease forwards;
+}
+
+
+/* ===== Flip Animation ===== */
+@keyframes flipY {
+  0% {
+    transform: rotateY(0deg);
+  }
+
+  50% {
+    transform: rotateY(90deg);
+  }
+
+  100% {
+    transform: rotateY(0deg);
+  }
+}
+
+.animate-flip {
+  animation: flipY 0.6s ease-in-out;
+  transform-style: preserve-3d;
+}
+
+
+/* ===== Line Draw Animation ===== */
+@keyframes drawLine {
+  from {
+    height: 0%;
+  }
+
+  to {
+    height: 100%;
+  }
+}
+
+.animate-drawLine {
+  animation: drawLine 0.6s ease-out forwards;
+}
+
+.animate-pulse-in {
+  animation: pulseIn 0.5s ease forwards;
+}
+
+.animate-pulse-out {
+  animation: pulseOut 0.4s ease forwards;
+}
+
+.animate-psp {
+  animation: pspGlow 2s ease-in-out infinite;
+}
+
+.rotate-y-0 {
+  transform: rotateY(0deg);
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
